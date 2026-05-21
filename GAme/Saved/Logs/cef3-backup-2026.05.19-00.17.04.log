@@ -1,0 +1,59 @@
+[0519/014307.388:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(102,1-6): warning X4000: use of potentially uninitialized variable (dyn_index_vec4_float4)
+
+[0519/014307.555:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(135,1): warning X4000: use of potentially uninitialized variable (f_i)
+C:\fakepath(137,1): warning X4000: use of potentially uninitialized variable (f_i)
+C:\fakepath(173,1): warning X4000: use of potentially uninitialized variable (f_u)
+
+[0519/014307.971:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(165,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel)
+
+[0519/014308.115:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(381,10-38): warning X4008: floating point division by zero
+C:\fakepath(381,10-38): warning X4008: floating point division by zero
+
+[0519/014308.769:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014308.769:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014308.770:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014308.770:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014308.770:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014308.770:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014308.935:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014308.936:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014308.936:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014308.936:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014308.936:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014308.936:ERROR:gl_utils.cc(314)] [.WebGL-000003D027B60880] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014318.571:ERROR:gpu_init.cc(426)] Passthrough is not supported, GL is disabled
+[0519/014356.848:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(102,1-6): warning X4000: use of potentially uninitialized variable (dyn_index_vec4_float4)
+
+[0519/014356.941:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(135,1): warning X4000: use of potentially uninitialized variable (f_i)
+C:\fakepath(137,1): warning X4000: use of potentially uninitialized variable (f_i)
+C:\fakepath(173,1): warning X4000: use of potentially uninitialized variable (f_u)
+
+[0519/014357.099:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(165,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel)
+
+[0519/014357.431:ERROR:gl_utils.cc(314)] [.WebGL-000003D027FD8200] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/014357.499:ERROR:gl_utils.cc(314)] [.WebGL-000003D027FD8200] GL_INVALID_OPERATION: Two textures of different types use the same sampler location.
+[0519/021703.043:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(102,1-6): warning X4000: use of potentially uninitialized variable (dyn_index_vec4_float4)
+
+[0519/021703.159:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(135,1): warning X4000: use of potentially uninitialized variable (f_i)
+C:\fakepath(137,1): warning X4000: use of potentially uninitialized variable (f_i)
+C:\fakepath(173,1): warning X4000: use of potentially uninitialized variable (f_u)
+
+[0519/021704.077:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(165,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel)
+
+[0519/021704.077:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(165,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel)
+
+[0519/021704.234:WARNING:angle_platform_impl.cc(48)] HLSLCompiler.cpp:257 (compileToBinary): 
+C:\fakepath(381,10-38): warning X4008: floating point division by zero
+C:\fakepath(381,10-38): warning X4008: floating point division by zero
+

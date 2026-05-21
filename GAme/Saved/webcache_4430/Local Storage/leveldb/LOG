@@ -1,0 +1,23 @@
+2026/05/19-11:13:16.099 47e4 Reusing MANIFEST C:/Users/zador/UE_Projects/GUGU/Saved/webcache_4430\Local Storage\leveldb/MANIFEST-000001
+2026/05/19-11:13:16.108 47e4 Recovering log #54
+2026/05/19-11:13:16.108 47e4 Level-0 table #57: started
+2026/05/19-11:13:16.112 47e4 Level-0 table #57: 79343 bytes OK
+2026/05/19-11:13:16.114 47e4 Delete type=0 #54
+2026/05/19-12:42:27.987 5c64 Level-0 table #60: started
+2026/05/19-12:42:27.990 5c64 Level-0 table #60: 79386 bytes OK
+2026/05/19-12:42:27.992 5c64 Delete type=0 #58
+2026/05/19-13:31:28.818 c8 Level-0 table #62: started
+2026/05/19-13:31:28.822 c8 Level-0 table #62: 79255 bytes OK
+2026/05/19-13:31:28.826 c8 Delete type=0 #59
+2026/05/19-13:31:28.827 c8 Compacting 4@0 + 1@1 files
+2026/05/19-13:31:28.832 c8 Generated table #63@0: 11 keys, 41565 bytes
+2026/05/19-13:31:28.832 c8 Compacted 4@0 + 1@1 files => 41565 bytes
+2026/05/19-13:31:28.833 c8 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/05/19-13:31:28.834 c8 Delete type=2 #53
+2026/05/19-13:31:28.834 c8 Delete type=2 #55
+2026/05/19-13:31:28.834 c8 Delete type=2 #57
+2026/05/19-13:31:28.834 c8 Delete type=2 #60
+2026/05/19-13:31:28.834 c8 Delete type=2 #62
+2026/05/19-16:02:49.795 2e7c Level-0 table #65: started
+2026/05/19-16:02:49.797 2e7c Level-0 table #65: 79151 bytes OK
+2026/05/19-16:02:49.798 2e7c Delete type=0 #61
